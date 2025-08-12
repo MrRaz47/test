@@ -1,0 +1,491 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SMA Nusantara - Website Resmi</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+    <link rel="icon" type="image/x-icon" href="{{ url_for('static', filename='favicon.ico') }}">
+    <meta name="description" content="SMA Nusantara - Sekolah Menengah Atas terdepan dengan pendidikan berkualitas dan karakter mulia">
+    <meta name="keywords" content="SMA, sekolah, pendidikan, Jakarta, Nusantara, prestasi">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <div class="logo-icon">SN</div>
+                    <div class="logo-text">
+                        <h1>SMP Muhammadiyah Cipanas</h1>
+                        <p>Berakhlaq Mulia</p>
+                    </div>
+                </div>
+                <nav>
+                    <ul>
+                        <li><a href="#" onclick="showSection('beranda')" class="nav-link active">Beranda</a></li>
+                        <li><a href="#" onclick="showSection('profil')" class="nav-link">Profil</a></li>
+                        <li><a href="#" onclick="showSection('akademik')" class="nav-link">Akademik</a></li>
+                        <li><a href="#" onclick="showSection('fasilitas')" class="nav-link">Fasilitas</a></li>
+                        <li><a href="#" onclick="showSection('kontak')" class="nav-link">Kontak</a></li>
+                    </ul>
+                </nav>
+                <div class="mobile-menu-toggle" onclick="toggleMobileMenu()">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Beranda Section -->
+        <section id="beranda" class="section active">
+            <div class="hero">
+                <div class="container">
+                    <h2>Selamat Datang di SMP Muhammadiyah Cipanas</h2>
+                    <p>Membangun generasi unggul dengan pendidikan berkualitas, karakter kuat, dan wawasan global untuk masa depan yang gemilang.</p>
+                    <button class="btn" onclick="showSection('profil')">Pelajari Lebih Lanjut</button>
+                </div>
+            </div>
+            
+            <div class="stats">
+                <div class="container">
+                    <div class="stats-grid">
+                        <div class="stat-item">
+                            <div class="stat-number" data-target="1250">0</div>
+                            <div class="stat-label">Siswa Aktif</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number" data-target="85">0</div>
+                            <div class="stat-label">Guru Berpengalaman</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number" data-target="95">0</div>
+                            <div class="stat-label">Tingkat Kelulusan (%)</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number" data-target="25">0</div>
+                            <div class="stat-label">Tahun Berpengalaman</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Berita & Pengumuman -->
+            <div class="news-section">
+                <div class="container">
+                    <h3 class="section-subtitle">Berita & Pengumuman Terbaru</h3>
+                    <div class="news-grid">
+                        <div class="news-item">
+                            <div class="news-date">15 Des 2024</div>
+                            <h4>Pendaftaran Siswa Baru 2025/2026</h4>
+                            <p>Pendaftaran siswa baru telah dibuka! Dapatkan informasi lengkap dan formulir pendaftaran.</p>
+                            <a href="#" class="news-link">Baca Selengkapnya →</a>
+                        </div>
+                        <div class="news-item">
+                            <div class="news-date">10 Des 2024</div>
+                            <h4>Juara 1 Olimpiade Matematika Tingkat Provinsi</h4>
+                            <p>Selamat kepada tim olimpiade matematika yang berhasil meraih juara 1 tingkat provinsi.</p>
+                            <a href="#" class="news-link">Baca Selengkapnya →</a>
+                        </div>
+                        <div class="news-item">
+                            <div class="news-date">5 Des 2024</div>
+                            <h4>Workshop Digital Literacy untuk Guru</h4>
+                            <p>Peningkatan kompetensi guru dalam menghadapi era digital melalui workshop intensif.</p>
+                            <a href="#" class="news-link">Baca Selengkapnya →</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Profil Section -->
+        <section id="profil" class="section">
+            <div class="container content-section">
+                <h2 class="section-title">Profil Sekolah</h2>
+                <div class="cards-grid">
+                    <div class="card">
+                        <div class="card-icon">🎯</div>
+                        <h3>Visi</h3>
+                        <p>Menjadi sekolah menengah atas terdepan yang menghasilkan lulusan berkarakter mulia, berprestasi akademik tinggi, dan siap menghadapi tantangan global.</p>
+                    </div>
+                    <div class="card">
+                        <div class="card-icon">🚀</div>
+                        <h3>Misi</h3>
+                        <p>Menyelenggarakan pendidikan berkualitas dengan pendekatan holistik, mengembangkan potensi siswa secara optimal, dan membangun karakter yang kuat.</p>
+                    </div>
+                    <div class="card">
+                        <div class="card-icon">⭐</div>
+                        <h3>Nilai-Nilai</h3>
+                        <p>Integritas, Keunggulan, Inovasi, Kerjasama, dan Kepedulian sebagai fondasi dalam setiap kegiatan pendidikan dan pembelajaran.</p>
+                    </div>
+                </div>
+                
+                <div class="history-section">
+                    <h3 class="section-subtitle">Sejarah Singkat</h3>
+                    <div class="history-content">
+                        <div class="history-timeline">
+                            <div class="timeline-item">
+                                <div class="timeline-year">1998</div>
+                                <div class="timeline-content">
+                                    <h4>Pendirian Sekolah</h4>
+                                    <p>SMA Nusantara didirikan dengan 120 siswa dan 15 guru, berkomitmen memberikan pendidikan berkualitas tinggi.</p>
+                                </div>
+                            </div>
+                            <div class="timeline-item">
+                                <div class="timeline-year">2005</div>
+                                <div class="timeline-content">
+                                    <h4>Akreditasi A</h4>
+                                    <p>Meraih akreditasi A dari Badan Akreditasi Nasional Sekolah/Madrasah (BAN-S/M).</p>
+                                </div>
+                            </div>
+                            <div class="timeline-item">
+                                <div class="timeline-year">2015</div>
+                                <div class="timeline-content">
+                                    <h4>Sekolah Digital</h4>
+                                    <p>Transformasi menjadi sekolah digital dengan fasilitas teknologi terdepan.</p>
+                                </div>
+                            </div>
+                            <div class="timeline-item">
+                                <div class="timeline-year">2024</div>
+                                <div class="timeline-content">
+                                    <h4>25 Tahun Berkiprah</h4>
+                                    <p>Merayakan 25 tahun pengabdian dalam dunia pendidikan dengan berbagai prestasi membanggakan.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Akademik Section -->
+        <section id="akademik" class="section">
+            <div class="container content-section">
+                <h2 class="section-title">Program Akademik</h2>
+                <div class="cards-grid">
+                    <div class="card">
+                        <div class="card-icon">🔬</div>
+                        <h3>IPA (Ilmu Pengetahuan Alam)</h3>
+                        <p>Program unggulan dengan fokus pada Matematika, Fisika, Kimia, dan Biologi. Dilengkapi laboratorium modern dan kegiatan penelitian siswa.</p>
+                        <div class="card-features">
+                            <span class="feature-tag">Lab Modern</span>
+                            <span class="feature-tag">Penelitian</span>
+                            <span class="feature-tag">Olimpiade</span>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <div class="card-icon">📚</div>
+                        <h3>IPS (Ilmu Pengetahuan Sosial)</h3>
+                        <p>Mengembangkan pemahaman tentang ekonomi, geografi, sejarah, dan sosiologi dengan pendekatan kontekstual dan aplikatif.</p>
+                        <div class="card-features">
+                            <span class="feature-tag">Ekonomi</span>
+                            <span class="feature-tag">Geografi</span>
+                            <span class="feature-tag">Sejarah</span>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <div class="card-icon">🎨</div>
+                        <h3>Bahasa dan Budaya</h3>
+                        <p>Program khusus untuk mengembangkan kemampuan berbahasa dan apresiasi budaya, termasuk bahasa Indonesia, Inggris, dan bahasa daerah.</p>
+                        <div class="card-features">
+                            <span class="feature-tag">Multilingual</span>
+                            <span class="feature-tag">Budaya</span>
+                            <span class="feature-tag">Sastra</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="extracurricular-section">
+                    <h3 class="section-subtitle">Ekstrakurikuler</h3>
+                    <div class="cards-grid">
+                        <div class="card">
+                            <div class="card-icon">🏆</div>
+                            <h3>Olahraga</h3>
+                            <p>Basket, Voli, Sepak Bola, Badminton, Tenis Meja, dan berbagai cabang olahraga lainnya dengan pelatih berpengalaman.</p>
+                        </div>
+                        <div class="card">
+                            <div class="card-icon">🎭</div>
+                            <h3>Seni dan Budaya</h3>
+                            <p>Teater, Tari, Musik, Paduan Suara, dan Seni Rupa untuk mengembangkan kreativitas dan bakat seni siswa.</p>
+                        </div>
+                        <div class="card">
+                            <div class="card-icon">💻</div>
+                            <h3>Teknologi</h3>
+                            <p>Robotika, Programming, Desain Grafis, dan Multimedia untuk mempersiapkan siswa di era digital.</p>
+                        </div>
+                        <div class="card">
+                            <div class="card-icon">🎤</div>
+                            <h3>Debat & Pidato</h3>
+                            <p>Melatih kemampuan berbicara di depan umum, berpikir kritis, dan berargumentasi dengan baik.</p>
+                        </div>
+                        <div class="card">
+                            <div class="card-icon">🌱</div>
+                            <h3>Lingkungan</h3>
+                            <p>Pecinta Alam, Green School, dan berbagai kegiatan peduli lingkungan untuk masa depan yang berkelanjutan.</p>
+                        </div>
+                        <div class="card">
+                            <div class="card-icon">📖</div>
+                            <h3>Keagamaan</h3>
+                            <p>Rohani Islam, Rohani Kristen, dan kegiatan spiritual lainnya untuk pembentukan karakter yang kuat.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Fasilitas Section -->
+        <section id="fasilitas" class="section">
+            <div class="container content-section">
+                <h2 class="section-title">Fasilitas Sekolah</h2>
+                <div class="cards-grid">
+                    <div class="card">
+                        <div class="card-icon">🏫</div>
+                        <h3>Ruang Kelas Modern</h3>
+                        <p>36 ruang kelas ber-AC dengan proyektor, sound system, dan akses internet untuk pembelajaran yang nyaman dan efektif.</p>
+                        <div class="facility-specs">
+                            <span>✓ AC & Ventilasi</span>
+                            <span>✓ Proyektor HD</span>
+                            <span>✓ WiFi Cepat</span>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <div class="card-icon">🔬</div>
+                        <h3>Laboratorium Lengkap</h3>
+                        <p>Lab Fisika, Kimia, Biologi, Komputer, dan Bahasa dengan peralatan modern dan standar internasional.</p>
+                        <div class="facility-specs">
+                            <span>✓ 5 Lab Sains</span>
+                            <span>✓ 2 Lab Komputer</span>
+                            <span>✓ 1 Lab Bahasa</span>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <div class="card-icon">📚</div>
+                        <h3>Perpustakaan Digital</h3>
+                        <p>Koleksi 15,000+ buku, akses e-book, ruang baca yang nyaman, dan sistem pencarian digital.</p>
+                        <div class="facility-specs">
+                            <span>✓ 15,000+ Buku</span>
+                            <span>✓ E-Library</span>
+                            <span>✓ Ruang Diskusi</span>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <div class="card-icon">🏃</div>
+                        <h3>Fasilitas Olahraga</h3>
+                        <p>Lapangan basket, voli, sepak bola, hall olahraga indoor, dan kolam renang untuk aktivitas fisik siswa.</p>
+                        <div class="facility-specs">
+                            <span>✓ Hall Indoor</span>
+                            <span>✓ Kolam Renang</span>
+                            <span>✓ 3 Lapangan</span>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <div class="card-icon">🍽️</div>
+                        <h3>Kantin Sehat</h3>
+                        <p>Menyediakan makanan bergizi dengan standar kebersihan tinggi dan harga terjangkau untuk siswa.</p>
+                        <div class="facility-specs">
+                            <span>✓ Menu Bergizi</span>
+                            <span>✓ Halal & Higienis</span>
+                            <span>✓ Harga Terjangkau</span>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <div class="card-icon">🚌</div>
+                        <h3>Transportasi Sekolah</h3>
+                        <p>Layanan antar-jemput dengan rute yang mencakup berbagai wilayah untuk kemudahan siswa.</p>
+                        <div class="facility-specs">
+                            <span>✓ 8 Rute</span>
+                            <span>✓ Bus Ber-AC</span>
+                            <span>✓ Sopir Berpengalaman</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Kontak Section -->
+        <section id="kontak" class="section">
+            <div class="container content-section">
+                <h2 class="section-title">Hubungi Kami</h2>
+                
+                <div class="contact-grid">
+                    <div class="contact-info">
+                        <h3>Informasi Kontak</h3>
+                        <div class="contact-card">
+                            <div class="contact-item">
+                                <div class="contact-icon">📍</div>
+                                <div class="contact-details">
+                                    <strong>Alamat:</strong><br>
+                                    Jl. Pendidikan No. 123<br>
+                                    Jakarta Selatan 12345
+                                </div>
+                            </div>
+                            <div class="contact-item">
+                                <div class="contact-icon">📞</div>
+                                <div class="contact-details">
+                                    <strong>Telepon:</strong><br>
+                                    (021) 1234-5678<br>
+                                    (021) 1234-5679
+                                </div>
+                            </div>
+                            <div class="contact-item">
+                                <div class="contact-icon">✉️</div>
+                                <div class="contact-details">
+                                    <strong>Email:</strong><br>
+                                    info@smanusantara.sch.id<br>
+                                    admin@smanusantara.sch.id
+                                </div>
+                            </div>
+                            <div class="contact-item">
+                                <div class="contact-icon">🕒</div>
+                                <div class="contact-details">
+                                    <strong>Jam Operasional:</strong><br>
+                                    Senin - Jumat: 07:00 - 16:00<br>
+                                    Sabtu: 07:00 - 12:00
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Map placeholder -->
+                        <div class="map-placeholder">
+                            <div class="map-content">
+                                <h4>📍 Lokasi Sekolah</h4>
+                                <p>Jl. Sukasari No. 47 Ds. Sindanglaya Kec. Cipanas Kab. Cianjur
+                                </p>
+                                <button class="btn-secondary" onclick="openMap()">Buka di Google Maps</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="contact-form-section">
+                        <h3>Kirim Pesan</h3>
+                        <div class="contact-form">
+                            <div class="success-message" id="successMessage">
+                                <div class="success-icon">✅</div>
+                                <div class="success-text">
+                                    <strong>Pesan Berhasil Dikirim!</strong><br>
+                                    Terima kasih atas perhatian Anda. Kami akan segera menghubungi Anda.
+                                </div>
+                            </div>
+                            <div class="error-message" id="errorMessage">
+                                <div class="error-icon">❌</div>
+                                <div class="error-text">
+                                    <strong>Terjadi Kesalahan!</strong><br>
+                                    <span id="errorText">Silakan coba lagi nanti.</span>
+                                </div>
+                            </div>
+                            <form id="contactForm">
+                                <div class="form-row">
+                                    <div class="form-group">
+                                        <label for="nama">Nama Lengkap *</label>
+                                        <input type="text" id="nama" name="nama" required>
+                                    </div>
+                                    <div class="form-group">
+                                        <label for="email">Email *</label>
+                                        <input type="email" id="email" name="email" required>
+                                    </div>
+                                </div>
+                                <div class="form-row">
+                                    <div class="form-group">
+                                        <label for="telepon">Nomor Telepon</label>
+                                        <input type="tel" id="telepon" name="telepon">
+                                    </div>
+                                    <div class="form-group">
+                                        <label for="kategori">Kategori Pertanyaan</label>
+                                        <select id="kategori" name="kategori">
+                                            <option value="">Pilih kategori...</option>
+                                            <option value="pendaftaran">Informasi Pendaftaran</option>
+                                            <option value="akademik">Program Akademik</option>
+                                            <option value="fasilitas">Fasilitas Sekolah</option>
+                                            <option value="biaya">Biaya Pendidikan</option>
+                                            <option value="ekstrakurikuler">Ekstrakurikuler</option>
+                                            <option value="lainnya">Lainnya</option>
+                                        </select>
+                                    </div>
+                                </div>
+                                <div class="form-group">
+                                    <label for="pesan">Pesan *</label>
+                                    <textarea id="pesan" name="pesan" placeholder="Tuliskan pertanyaan atau pesan Anda di sini..." required></textarea>
+                                </div>
+                                <button type="submit" class="btn btn-submit" id="submitBtn">
+                                    <span class="btn-text">Kirim Pesan</span>
+                                    <span class="btn-loading">Mengirim...</span>
+                                </button>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>SMA Nusantara</h3>
+                    <p>Membangun generasi unggul dengan pendidikan berkualitas dan karakter mulia.</p>
+                    <div class="footer-info">
+                        <p><strong>Akreditasi:</strong> A</p>
+                        <p><strong>NPSN:</strong> 20109876</p>
+                        <p><strong>Status:</strong> Swasta</p>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h3>Program Unggulan</h3>
+                    <ul>
+                        <li><a href="#">Kelas Olimpiade</a></li>
+                        <li><a href="#">Program Bilingual</a></li>
+                        <li><a href="#">Kelas Entrepreneur</a></li>
+                        <li><a href="#">Program Tahfidz</a></li>
+                        <li><a href="#">Kelas Akselerasi</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Prestasi Terbaru</h3>
+                    <ul>
+                        <li>🏆 Juara 1 OSN Matematika Tingkat Provinsi</li>
+                        <li>🏆 Juara 2 Lomba Debat Bahasa Inggris</li>
+                        <li>🏆 Juara 1 Festival Sains Nasional</li>
+                        <li>🏆 Best School Award 2023</li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Media Sosial</h3>
+                    <div class="social-links">
+                        <a href="#" class="social-link facebook">
+                            <span class="social-icon">📘</span>
+                            <span>Facebook</span>
+                        </a>
+                        <a href="#" class="social-link instagram">
+                            <span class="social-icon">📷</span>
+                            <span>Instagram</span>
+                        </a>
+                        <a href="#" class="social-link twitter">
+                            <span class="social-icon">🐦</span>
+                            <span>Twitter</span>
+                        </a>
+                        <a href="#" class="social-link youtube">
+                            <span class="social-icon">📺</span>
+                            <span>YouTube</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 AnakMuda Comm.</p>
+                <p>Dibuat dengan ❤️ untuk pendidikan Indonesia</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Loading overlay -->
+    <div class="loading-overlay" id="loadingOverlay">
+        <div class="loading-spinner"></div>
+        <p>Memuat...</p>
+    </div>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+<script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'96a3834037e6a8cd',t:'MTc1NDM2NzczOS4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>
